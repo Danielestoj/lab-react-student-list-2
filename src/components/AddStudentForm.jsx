@@ -21,7 +21,7 @@ function AddStudentForm({ onAddStudent }) {
       graduated
     };
 
-    onAddStudent(newStudent); // Call the function from props
+    onAddStudent(newStudent); 
 
     // Reset form fields
     setFullName('');
